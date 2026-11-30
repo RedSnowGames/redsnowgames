@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Maxfiylik va shartlar | VirusLoop</title>
+    <link rel="icon" type="image/png" href="redsnow.png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+    <style>
+        :root { color-scheme: dark; }
+        * { box-sizing: border-box; }
+        html, body { margin: 0; min-height: 100%; }
+        body {
+            background: #050505;
+            color: #eee;
+            font-family: Inter, system-ui, sans-serif;
+        }
+        .bar, main {
+            width: min(42rem, calc(100% - 2rem));
+            margin-left: auto;
+            margin-right: auto;
+        }
+        .bar {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            gap: 1rem;
+            flex-wrap: wrap;
+            padding-top: 1.5rem;
+        }
+        .back, .langs a {
+            text-decoration: none;
+            font-weight: 700;
+            letter-spacing: 0.16em;
+            text-transform: uppercase;
+        }
+        .back { color: #9ca3af; font-size: 0.72rem; }
+        .back:hover { color: #fff; }
+        .langs { display: flex; align-items: center; gap: 0.85rem; }
+        .langs a { color: #6b7280; font-size: 0.68rem; }
+        .langs a.active { color: #2dfd9c; }
+        .langs a:hover { color: #fff; }
+        .langs span { width: 1px; height: 0.75rem; background: rgba(255,255,255,0.2); }
+        main {
+            margin-top: 1.75rem;
+            margin-bottom: 4rem;
+            background: rgba(20, 20, 20, 0.8);
+            border: 1px solid #222;
+            border-radius: 1.5rem;
+            padding: clamp(1.25rem, 4vw, 2.5rem);
+        }
+        h1 {
+            margin: 0 0 0.4rem;
+            font-size: clamp(1.6rem, 1.15rem + 2vw, 2.25rem);
+            line-height: 1.15;
+            font-weight: 700;
+        }
+        .studio {
+            margin: 0 0 1.75rem;
+            color: #9ca3af;
+            font-size: 0.8rem;
+            letter-spacing: 0.14em;
+            text-transform: uppercase;
+        }
+        p {
+            margin: 0 0 1.1rem;
+            font-size: clamp(1rem, 0.96rem + 0.25vw, 1.125rem);
+            line-height: 1.7;
+            overflow-wrap: anywhere;
+        }
+        a.mail { color: #2dfd9c; text-decoration: none; }
+        a.mail:hover { text-decoration: underline; }
+    </style>
+</head>
+<body>
+    <div class="bar">
+        <a class="back" href="index_uz.html">Bosh sahifa</a>
+        <nav class="langs" aria-label="Language">
+            <a href="privacy.html">RU</a>
+            <span></span>
+            <a class="active" href="privacy_uz.html">UZ</a>
+            <span></span>
+            <a href="privacy_en.html">EN</a>
+        </nav>
+    </div>
+    <main>
+        <h1>Maxfiylik va shartlar</h1>
+        <p class="studio">Red Snow Games</p>
+        <p>VirusLoop — bu Red Snow Games tomonidan taqdim etilgan beta-versiyadagi o‘yin. U to‘liq yakunlanmagan bo‘lib, kutilmagan xatoliklar (crash) yuzaga kelishi yoki o‘zgarishi mumkin.</p>
+        <p>O‘yindagi shaharlar, ismlar, qahramonlar va voqealar to‘qima. Ular real shaxslar, tashkilotlar yoki haqiqiy voqealarni aks ettirmaydi.</p>
+        <p>O‘yinchi ID raqami, ixtiyoriy ravishda kiritilgan elektron pochta, o‘yinlar soni va Payme sahifasiga tashriflar faqat shu qurilmada saqlanadi. Markaziy akkaunt serverlari mavjud emas. O‘yinni o‘chirib yuborish ushbu ma'lumotlarni ham o‘chirib yuboradi.</p>
+        <p>Payme orqali qilingan to‘lovlar ixtiyoriy moliyaviy yordam hisoblanadi. Ular ushbu beta-versiyada hech qanday buyum yoki imtiyozlarni ochib bermaydi. Payme sahifasining ochilishi to‘lov to‘liq amalga oshirilganini anglatmaydi.</p>
+        <p>Reklamalarni ko‘rish ixtiyoriy. O‘yinni o‘ynash orqali siz ushbu shartlarga rozilik bildirasiz.</p>
+        <p>Bog‘lanish uchun: <a class="mail" href="mailto:isaacrustamovich@gmail.com">isaacrustamovich@gmail.com</a></p>
+    </main>
+</body>
+</html>

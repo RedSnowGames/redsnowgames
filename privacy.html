@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Политика и условия | VirusLoop</title>
+    <link rel="icon" type="image/png" href="redsnow.png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+    <style>
+        :root { color-scheme: dark; }
+        * { box-sizing: border-box; }
+        html, body { margin: 0; min-height: 100%; }
+        body {
+            background: #050505;
+            color: #eee;
+            font-family: Inter, system-ui, sans-serif;
+        }
+        .bar, main {
+            width: min(42rem, calc(100% - 2rem));
+            margin-left: auto;
+            margin-right: auto;
+        }
+        .bar {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            gap: 1rem;
+            flex-wrap: wrap;
+            padding-top: 1.5rem;
+        }
+        .back, .langs a {
+            text-decoration: none;
+            font-weight: 700;
+            letter-spacing: 0.16em;
+            text-transform: uppercase;
+        }
+        .back { color: #9ca3af; font-size: 0.72rem; }
+        .back:hover { color: #fff; }
+        .langs { display: flex; align-items: center; gap: 0.85rem; }
+        .langs a { color: #6b7280; font-size: 0.68rem; }
+        .langs a.active { color: #2dfd9c; }
+        .langs a:hover { color: #fff; }
+        .langs span { width: 1px; height: 0.75rem; background: rgba(255,255,255,0.2); }
+        main {
+            margin-top: 1.75rem;
+            margin-bottom: 4rem;
+            background: rgba(20, 20, 20, 0.8);
+            border: 1px solid #222;
+            border-radius: 1.5rem;
+            padding: clamp(1.25rem, 4vw, 2.5rem);
+        }
+        h1 {
+            margin: 0 0 0.4rem;
+            font-size: clamp(1.6rem, 1.15rem + 2vw, 2.25rem);
+            line-height: 1.15;
+            font-weight: 700;
+        }
+        .studio {
+            margin: 0 0 1.75rem;
+            color: #9ca3af;
+            font-size: 0.8rem;
+            letter-spacing: 0.14em;
+            text-transform: uppercase;
+        }
+        p {
+            margin: 0 0 1.1rem;
+            font-size: clamp(1rem, 0.96rem + 0.25vw, 1.125rem);
+            line-height: 1.7;
+            overflow-wrap: anywhere;
+        }
+        a.mail { color: #2dfd9c; text-decoration: none; }
+        a.mail:hover { text-decoration: underline; }
+    </style>
+</head>
+<body>
+    <div class="bar">
+        <a class="back" href="index.html">На главную</a>
+        <nav class="langs" aria-label="Language">
+            <a class="active" href="privacy.html">RU</a>
+            <span></span>
+            <a href="privacy_uz.html">UZ</a>
+            <span></span>
+            <a href="privacy_en.html">EN</a>
+        </nav>
+    </div>
+    <main>
+        <h1>Политика и условия</h1>
+        <p class="studio">Red Snow Games</p>
+        <p>VirusLoop — это игра в стадии бета-тестирования от студии Red Snow Games. Она находится в разработке, может содержать ошибки (вылеты/краши) и подвергаться изменениям.</p>
+        <p>Все города, имена, персонажи и события в игре вымышлены. Любые сходства с реальными людьми, организациями или событиями случайны.</p>
+        <p>ID игрока, необязательный адрес электронной почты, статистика матчей и посещения страницы Payme сохраняются исключительно на этом устройстве. Централизованный сервер учетных записей отсутствует. Удаление игры приводит к полному удалению этих данных.</p>
+        <p>Платежи через Payme являются добровольной поддержкой проекта. Они не открывают никаких внутриигровых предметов или преимуществ в этой бета-версии. Открытие страницы Payme не означает, что платеж был успешно завершен.</p>
+        <p>Просмотр рекламы является добровольным. Продолжая играть, вы соглашаетесь с данными условиями.</p>
+        <p>Контакт для связи: <a class="mail" href="mailto:isaacrustamovich@gmail.com">isaacrustamovich@gmail.com</a></p>
+    </main>
+</body>
+</html>
