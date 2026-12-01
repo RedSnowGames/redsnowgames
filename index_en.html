@@ -60,77 +60,9 @@
     </p>
 </div>
 
-    <!-- Твой личный Вейтлист (Google Sheets) -->
-<div class="max-w-md mx-auto bg-black/40 border border-[#2dfd9c]/20 p-8 rounded-3xl backdrop-blur-sm shadow-2xl text-center">
-    <h3 class="text-[10px] uppercase tracking-[0.3em] text-gray-500 mb-6 font-bold">The waiting system is active.</h3>
-    
-    <form id="waitlist-form" class="flex flex-col gap-4">
-        <input type="email" name="email" placeholder="Enter your Email" required 
-            class="bg-black/60 border border-gray-800 rounded-xl px-6 py-4 text-white focus:outline-none focus:border-[#2dfd9c] transition-all text-center">
-        <button type="submit" id="submit-btn" 
-            class="bg-[#2dfd9c] text-black font-black py-4 rounded-xl uppercase tracking-widest hover:scale-[1.02] transition-transform active:scale-95">
-            Wait for the release
-        </button>
-    </form>
-
-    <div id="success-msg" class="hidden text-[#2dfd9c] font-bold mt-4 uppercase text-[10px] tracking-widest animate-pulse">
-        You’re in the system. See you in Tashkent.
-    </div>
-
-    <!-- Живой счетчик -->
-    <p class="mt-8 text-[10px] text-gray-600 uppercase tracking-[0.3em]">
-        Waiting for the release: <span id="waitlist-counter" class="text-[#2dfd9c] text-sm">Loading...</span>
-    </p>
-</div>
-
-<script>
-    // Твоя ссылка из Google (уже вставлена)
-    const scriptURL = 'https://script.google.com/macros/s/AKfycbx8bwBq7C4eiiYiPl8-xvDmAGEnXLJK6rsTcVPgg0GamZJl4x26GlDfFycDPVSV2NQG/exec';
-    const form = document.getElementById('waitlist-form');
-    const counterElement = document.getElementById('waitlist-counter');
-
-    // 1. Получаем число людей СРАЗУ при загрузке страницы
-    window.addEventListener('load', () => {
-        fetch(scriptURL)
-            .then(response => response.json())
-            .then(data => {
-                counterElement.innerText = 1248 + data.count;
-            })
-            .catch(() => {
-                counterElement.innerText = "1248"; 
-            });
-    });
-
-    // 2. Отправка формы с проверкой на дубликаты
-    form.addEventListener('submit', e => {
-      e.preventDefault();
-      const btn = document.getElementById('submit-btn');
-      btn.disabled = true;
-      btn.innerText = 'Loading...';
-
-      fetch(scriptURL, { method: 'POST', body: new FormData(form)})
-        .then(response => response.json())
-        .then(data => {
-            if (data.result === 'exists') {
-                // Если почта уже есть в таблице
-                alert('This email is already registered in the waiting system!');
-                btn.disabled = false;
-                btn.innerText = 'Wait for the release';
-            } else {
-                // Если почта новая
-                form.classList.add('hidden');
-                document.getElementById('success-msg').classList.remove('hidden');
-                counterElement.innerText = 1248 + data.count;
-            }
-        })
-        .catch(error => {
-            console.error('Error!', error.message);
-            alert('Error! Please try again.');
-            btn.disabled = false;
-            btn.innerText = 'Wait for the release';
-        });
-    });
-</script>
+    <p class="text-center text-[10px] md:text-xs uppercase tracking-[0.3em] text-[#2dfd9c] mb-14">
+    Coming soon to Google Play
+</p>
     
     </header>
 
